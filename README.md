@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there 👋, I'm Raneem Alqahtani  
 
-<!--
-**rraneemq/rraneemq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 *Computer Science Student* at Imam University  
+🤖 *AI & Data Analysis Enthusiast*  
+💻 Passionate about applying technology to solve real-world problems  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills  
+- *Languages:* Python, Java, PHP, SQL  
+- *Tools & Technologies:* GitHub, GitHub Actions, Streamlit, VS Code, IntelliJ  
+- *Areas of Interest:* Artificial Intelligence, Data Analysis, Security  
+
+---
+
+## 📂 Featured Projects  
+- 🚀 [Smart Study Buddy](https://github.com/raneemq/smart-study) – AI-powered study assistant  
+- 🏙 [Riyadh Metro System](https://github.com/Ebtehal-1/RiyadhMetroProj3) – University software engineering project  
+- 📡 UDP Socket Ping Pong – Network programming project  
+
+---
+
+## 📫 Connect with Me  
+- [LinkedIn](https://www.linkedin.com/in/raneem-alqhtani-b89a152b7)  
+- 📧 Email: (raneemqh26@gmail.com)
